@@ -9,7 +9,7 @@ My name is Alexander 'Alex' Jones, and I'm an aspiring Computing student current
   - **Electronics Technician "A" School (Great Lakes, Illinois)** - October, 2018
   - **Information Systems Maintenance "C" School (San Diego, California)** - April, 2019
   - **Northeast State Community College (Bristol, TN)** - January, 2024 to June 2026
-  - **East Tennessee State Community College (Johnson City, TN)** - August 2026 to Present
+  - **East Tennessee State University (Johnson City, TN)** - August 2026 to Present
 - **Skills**: C#, Python, PowerShell, Bash, JavaScript, TypeScript, Docker, Kubernetes, CI/CD
 - **Location**: Bristol, Tennessee, USA
 
@@ -25,5 +25,6 @@ My goal is to continue to grow as a developer, contributing to open-source proje
 
 ## Projects & Highlights
 
-- Contributed to a repository that uses Jupyter Notebooks to demonstrate discrete mathematical structures: [check it out here.](https://github.com/jmcmeen/discrete-structures)
+- Created a weather dashboard utilizing an API backend and a React frontend. Also includes a connection to a Raspberry Pi with a temperature and humidity sensor. As a capstone project, it shows everything I've learned including collaborating with others using version control: [check it out here.](https://github.com/alex-jns/environmental-monitor)
 - Created a repository for a college C# project that demonstrates by ability to create a WinForms apps, integrate APIs, and create meaningful classes with inheritance: [check it out here.](https://github.com/alex-jns/neows-gui)
+- Contributed to a repository that uses Jupyter Notebooks to demonstrate discrete mathematical structures: [check it out here.](https://github.com/jmcmeen/discrete-structures)
